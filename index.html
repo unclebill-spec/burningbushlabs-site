@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#000000">
+  <title>Burning Bush Labs</title>
+  <meta name="description" content="Burning Bush Labs builds browser RPGs, AI consoles, and connected home panels.">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-bar">
+      <a class="brand" href="#content">
+        <img src="assets/logo.svg" width="640" height="852" alt="">
+        <span>Burning Bush Labs</span>
+      </a>
+      <nav aria-label="Sections">
+        <ul>
+          <li><a href="#projects">Games</a></li>
+          <li><a href="#consoles">AI consoles</a></li>
+          <li><a href="#home">Home panels</a></li>
+          <li><a href="#method">How we work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="content">
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <h1 id="hero-title">Burning Bush Labs</h1>
+        <p class="mission">We build AI tools, games, and practical experiments that connect software and hardware.</p>
+        <p class="support">A company developing browser role-playing games, consoles that connect different AI models, and panels for the home.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#projects">See projects</a>
+          <a class="button button-secondary" href="#contact">Contact</a>
+        </div>
+        <p class="byline">Founded by Will Weathersbee.</p>
+      </div>
+      <img class="hero-logo" src="assets/logo.svg" width="640" height="852"
+        alt="A gnarled white swamp tree on black, with grey flames rising from the branches." fetchpriority="high">
+    </section>
+
+    <section class="band" id="projects" aria-labelledby="projects-heading">
+      <div class="wrap">
+        <h2 id="projects-heading">Flagship games</h2>
+        <div class="flagships">
+          <article class="flagship">
+            <a class="feature-media" href="https://unclebill-spec.github.io/hd2d-suite/games/hearthmoor/" tabindex="-1" aria-hidden="true">
+              <img src="assets/hearthmoor.webp" width="1280" height="720"
+                alt="Hearthmoor gameplay in Mossbrook Springs, with pixel-art characters among giant mushrooms beside a glowing spring.">
+            </a>
+            <div class="flagship-copy">
+              <p class="tag">Playable in browser · In development</p>
+              <h3><a href="https://unclebill-spec.github.io/hd2d-suite/games/hearthmoor/">Hearthmoor</a></h3>
+              <p>A cozy action RPG that places pixel-art characters in a lit, miniature 3D world. Pick a hero, light the lanterns, and follow the Rainbow Rift to the Nine Realms.</p>
+              <p>Players explore, talk to villagers, and fight with weapons and spells. Hearthmoor plays on a computer or phone with keyboard and mouse, touch controls, or a controller.</p>
+              <a class="button button-primary" href="https://unclebill-spec.github.io/hd2d-suite/games/hearthmoor/">Play Hearthmoor</a>
+            </div>
+          </article>
+
+          <article class="flagship flagship-reverse">
+            <a class="feature-media" href="https://unclebill-spec.github.io/the-last-inn/" tabindex="-1" aria-hidden="true">
+              <img src="assets/the-last-inn.webp" width="1280" height="720"
+                alt="The Last Inn gameplay showing a party of three characters outside a dark inn, lit by pink and purple light.">
+            </a>
+            <div class="flagship-copy">
+              <p class="tag">Playable in browser · In development</p>
+              <h3><a href="https://unclebill-spec.github.io/the-last-inn/">The Last Inn</a></h3>
+              <p>A cel-shaded 3D action RPG set around an inn on a floating island in a dark cosmic world of castles, planets, and stars.</p>
+              <p>Travel with Sable and Vespera, fight monsters, and upgrade your gear. A boat and fast-travel lanterns connect the starting island to a second island and the Obsidian Citadel.</p>
+              <a class="button button-primary" href="https://unclebill-spec.github.io/the-last-inn/">Play The Last Inn</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="consoles" aria-labelledby="consoles-heading">
+      <div class="wrap">
+        <h2 id="consoles-heading">AI consoles</h2>
+        <p class="section-intro">Grok Bot is the hub. It coordinates our work across smaller models running on our own computers and larger models in the cloud.</p>
+        <div class="cards cards-three">
+          <article class="card">
+            <p class="tag">Internal</p>
+            <h3>Grok Bot as the hub</h3>
+            <p>We give instructions to a team of AI agents connected through Grok Bot. They handle research, coding, art, audio, and testing, and send jobs to local models or cloud models depending on the work.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Prototype</p>
+            <h3>Game Studio Console</h3>
+            <p>A console for putting game designs, world data, and assets together. It exports them into a reusable Three.js game template for playtesting and can route work between local and cloud computing.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Internal</p>
+            <h3>The Gauntlet</h3>
+            <p>A multi-model review tool, available from the command line and a small web console. Several AI models suggest improvements, then challenge or defend each other's ideas. An optional extra round checks the final recommendation against its sources.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Internal</p>
+            <h3>A100 Studio Console</h3>
+            <p>A private console for generating and editing images and turning images into video with several AI models on a rented cloud GPU.</p>
+          </article>
+          <article class="card card-wide">
+            <p class="tag">Internal</p>
+            <h3>Home AI lab</h3>
+            <p>An RTX 3060 desktop handles heavier local image, video, audio, and language-model work. A Razer laptop handles lighter jobs such as transcription and background removal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="home" aria-labelledby="home-heading">
+      <div class="wrap">
+        <h2 id="home-heading">Smart panels for the home</h2>
+        <p class="section-intro">Private home projects built with TVs, small ESP32 boards, e-ink screens, and 3D-printed parts.</p>
+        <div class="cards cards-three">
+          <article class="card">
+            <p class="tag">Built for home use</p>
+            <h3>Kitchen TV dashboard</h3>
+            <p>A self-hosted dashboard that opens automatically on a kitchen TV. It displays live information and household messages, with a phone page for adding chores and messages.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Built for home use</p>
+            <h3>CYD ESP32 display</h3>
+            <p>A 2.8-inch ESP32 touchscreen that shows live market prices, receiving data over USB or falling back to Wi-Fi.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Built for internal use</p>
+            <h3>Agent status dashboard</h3>
+            <p>A private web panel that shows the status of automated tasks in one place.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Prototype</p>
+            <h3>E-ink voice puck</h3>
+            <p>An M5Paper Color desk device with buttons for talking to AI chat or Grok Bot. A home desktop turns speech into text and reads replies aloud.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Design prototype</p>
+            <h3>SnapRail sensor modules</h3>
+            <p>A 3D-printable magnetic ESP32 carrier, with a first sensor module designed for temperature and humidity readings.</p>
+          </article>
+          <article class="card">
+            <p class="tag">Planned</p>
+            <h3>Home server and smart panels</h3>
+            <p>A self-hosted AI assistant server and a central dashboard, with panels on spare tablets, including an e-ink tablet, and a spare monitor. We also plan room-presence sensing and ESP32 desk companions that show agent status or respond to voice.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="wellness" aria-labelledby="wellness-heading">
+      <div class="wrap">
+        <h2 id="wellness-heading">Planned: nurse-designed health assistant</h2>
+        <div class="prose">
+          <p class="tag">Planned product line · Not yet available</p>
+          <p>We plan to build a wearable or portable ESP32 assistant, designed by an emergency room nurse, to provide general health information and triage-style guidance on when to seek care.</p>
+          <p class="spaced">It will offer general wellness information only. It will not diagnose conditions or replace care from a medical professional. In an emergency, call 911 or your local emergency number.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="work" aria-labelledby="work-heading">
+      <div class="wrap">
+        <h2 id="work-heading">Other areas of work</h2>
+        <p class="section-intro">Burning Bush Labs is a multimodal tool development company. Alongside these projects, we work on AI for hardware repair, including GPU reballing and getting more capability out of graphics cards; 3D printing; solar power; small applets for phones, games, and consoles; and other video games.</p>
+      </div>
+    </section>
+
+    <section class="band" id="method" aria-labelledby="method-heading">
+      <div class="wrap prose">
+        <h2 id="method-heading">How we work</h2>
+        <p>Burning Bush Labs is an AI-first, one-person studio with an AI agent team.</p>
+        <ul>
+          <li>Will Weathersbee decides what to build and reviews the work.</li>
+          <li>AI agents help research, write code, make art and audio, and test.</li>
+          <li>Existing tools are reused first.</li>
+          <li>Local or free models are preferred before paid computing.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band" id="contact" aria-labelledby="contact-heading">
+      <div class="wrap">
+        <h2 id="contact-heading">Contact</h2>
+        <p class="email"><a href="mailto:hello@burningbushlabs.com">hello@burningbushlabs.com</a></p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Burning Bush Labs</p>
+    </div>
+  </footer>
+</body>
+</html>
